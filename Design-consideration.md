@@ -1,0 +1,3 @@
+Welcome to the Esandi_Onara_portfolio_2026 wiki!
+ # Overview
+## I am making a café website that presents information about the café, opening hours, menu and overall information about that café and a webpage about a New Zealand animal of kororoa, which shows about information, key facts, images, and interesting stories based from this animal. Both projects show my ability to design, structure and present information in a  visually appealing and easy-to-use way. This helps for people who are looking for information about the café, customers who need to check on opening hours and menus, and students and students learning about NZ animal "kororoa." 
